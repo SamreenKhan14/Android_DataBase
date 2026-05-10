@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StudentActivity">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/txthead"
+        android:text="Student Details"
+        android:textSize="25sp"
+        android:textAlignment="center"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edtid"
+        android:hint="Register number"
+        android:textSize="20sp"
+        android:layout_below="@id/txthead"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edtname"
+        android:hint="Student name"
+        android:textSize="20sp"
+        android:layout_below="@+id/edtid"/>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/btninsert"
+        android:text="Insert"
+        android:layout_below="@id/edtname"
+        android:layout_marginLeft="100dp"
+        android:onClick="insert"/>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnread"
+        android:text="Read"
+        android:layout_below="@id/edtname"
+        android:layout_toRightOf="@id/btninsert"
+        android:layout_marginLeft="20dp"
+        android:onClick="read"/>
+    <ListView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/lstview"
+        android:layout_below="@id/btninsert"
+        android:layout_marginTop="20dp"/>
+</RelativeLayout>
